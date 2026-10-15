@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bored? Find Something To Do</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        <div class="logo">
+          <span class="logo-icon" aria-hidden="true">🎯</span>
+          <span class="logo-text">Bored<span class="logo-accent">?</span></span>
+        </div>
+        <p class="header-tagline">Cure your boredom — one activity at a time.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== MAIN ===== -->
+  <main class="main-content">
+    <div class="container">
+
+      <!-- ── HERO / SURPRISE ME ── -->
+      <section class="hero-section" aria-labelledby="surprise-heading">
+        <h1 id="surprise-heading" class="hero-title">Not sure what to do?</h1>
+        <p class="hero-subtitle">Let us pick something completely random for you.</p>
+        <button
+          id="surprise-btn"
+          class="btn btn-primary btn-large"
+          aria-label="Get a surprise random activity"
+        >
+          <span class="btn-icon" aria-hidden="true">🎲</span>
+          <span class="btn-label">Surprise Me</span>
+          <span class="btn-spinner" aria-hidden="true"></span>
+        </button>
+      </section>
+
+      <!-- ── DIVIDER ── -->
+      <div class="section-divider" role="separator">
+        <span class="divider-text">or search by preference</span>
+      </div>
+
+      <!-- ── FILTER PANEL ── -->
+      <section class="filter-section" aria-labelledby="filter-heading">
+        <h2 id="filter-heading" class="filter-title">Find the right activity</h2>
+        <p class="filter-subtitle">Pick one or both filters, then hit Find Activity.</p>
+
+        <div class="filter-controls">
+          <div class="filter-group">
+            <label class="filter-label" for="type-select">Activity Type</label>
+            <div class="select-wrapper">
+              <select id="type-select" class="filter-select" aria-label="Filter by activity type">
+                <option value="">Any Type</option>
+                <option value="education">🎓 Education</option>
+                <option value="recreational">🏃 Recreational</option>
+                <option value="social">👥 Social</option>
+                <option value="charity">❤️ Charity</option>
+                <option value="cooking">🍳 Cooking</option>
+                <option value="relaxation">🧘 Relaxation</option>
+                <option value="busywork">📋 Busywork</option>
+              </select>
+              <span class="select-arrow" aria-hidden="true">▾</span>
+            </div>
+          </div>
+
+          <div class="filter-group">
+            <label class="filter-label" for="participants-select">Participants</label>
+            <div class="select-wrapper">
+              <select id="participants-select" class="filter-select" aria-label="Filter by number of participants">
+                <option value="">Any Number</option>
+                <option value="1">1 Person</option>
+                <option value="2">2 People</option>
+                <option value="3">3 People</option>
+                <option value="4">4 People</option>
+                <option value="5">5 People</option>
+                <option value="6">6 People</option>
+                <option value="8">8 People</option>
+              </select>
+              <span class="select-arrow" aria-hidden="true">▾</span>
+            </div>
+          </div>
+
+          <div class="filter-action">
+            <button
+              id="filter-btn"
+              class="btn btn-secondary btn-large"
+              aria-label="Find activities matching selected filters"
+            >
+              <span class="btn-icon" aria-hidden="true">🔍</span>
+              <span class="btn-label">Find Activity</span>
+              <span class="btn-spinner" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── RESULTS AREA ── -->
+      <section id="results-section" class="results-section" aria-live="polite" aria-label="Activity results">
+
+        <!-- Loading skeleton -->
+        <div id="loading" class="loading-state" hidden aria-label="Loading activities">
+          <div class="loading-inner">
+            <div class="spinner" aria-hidden="true"></div>
+            <p class="loading-text">Finding your next adventure…</p>
+          </div>
+        </div>
+
+        <!-- Error banner -->
+        <div id="error-banner" class="error-banner" hidden role="alert">
+          <div class="error-inner">
+            <span class="error-icon" aria-hidden="true">⚠️</span>
+            <p id="error-message" class="error-message"></p>
+            <button
+              id="error-dismiss"
+              class="error-dismiss"
+              aria-label="Dismiss error message"
+            >✕</button>
+          </div>
+        </div>
+
+        <!-- Cards grid -->
+        <div id="cards-grid" class="cards-grid" role="list" aria-label="Activity cards"></div>
+
+      </section>
+
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>
+        Powered by the
+        <a href="https://bored-api.appbrewery.com" target="_blank" rel="noopener noreferrer">
+          Bored API
+        </a>
+        · Rate limit: 100 requests / 15 min
+      </p>
+    </div>
+  </footer>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
