@@ -1,0 +1,15 @@
+{
+  "name": "workshop-1-bored-api",
+  "version": "1.0.0",
+  "description": "Workshop 1 — Bored API with Express backend proxy",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.20.0",
+    "cors": "^2.8.6",
+    "express": "^4.19.2"
+  }
+}

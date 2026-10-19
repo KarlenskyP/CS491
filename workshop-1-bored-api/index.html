@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bored? Let's Fix That.</title>
+  <style>
+    /* ── Reset & base ── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      color: #333;
+      padding: 1.5rem;
+    }
+
+    /* ── Card ── */
+    .card {
+      background: #fff;
+      border-radius: 20px;
+      padding: 2.5rem 2.5rem 2rem;
+      max-width: 520px;
+      width: 100%;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+      transition: transform 0.2s ease;
+    }
+
+    .card:hover { transform: translateY(-2px); }
+
+    /* ── Header ── */
+    .card-header {
+      text-align: center;
+      margin-bottom: 1.75rem;
+    }
+
+    .card-header .emoji {
+      font-size: 3rem;
+      display: block;
+      margin-bottom: 0.4rem;
+      line-height: 1;
+    }
+
+    .card-header h1 {
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: #764ba2;
+      letter-spacing: -0.5px;
+    }
+
+    .card-header p {
+      font-size: 0.875rem;
+      color: #888;
+      margin-top: 0.3rem;
+    }
+
+    /* ── Activity display ── */
+    #activity-box {
+      background: #f8f5ff;
+      border-left: 4px solid #764ba2;
+      border-radius: 8px;
+      padding: 1.25rem 1.25rem;
+      margin-bottom: 1.5rem;
+      min-height: 72px;
+      display: flex;
+      align-items: center;
+    }
+
+    #activity-text {
+      font-size: 1.15rem;
+      font-weight: 600;
+      line-height: 1.45;
+      color: #2d2d2d;
+    }
+
+    /* ── Metadata pills ── */
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0.65rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .meta-item {
+      background: #f4f4f8;
+      border-radius: 10px;
+      padding: 0.65rem 0.9rem;
+    }
+
+    .meta-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #999;
+      margin-bottom: 0.2rem;
+    }
+
+    .meta-value {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: #333;
+    }
+
+    /* ── Type badge ── */
+    .type-badge {
+      display: inline-block;
+      padding: 0.2em 0.65em;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: capitalize;
+      background: #ede7f6;
+      color: #6a1b9a;
+    }
+
+    /* ── Link ── */
+    #activity-link-wrap {
+      margin-bottom: 1.5rem;
+      text-align: center;
+    }
+
+    #activity-link {
+      font-size: 0.85rem;
+      color: #667eea;
+      text-decoration: none;
+      border-bottom: 1px dashed #667eea;
+    }
+
+    #activity-link:hover { color: #764ba2; border-color: #764ba2; }
+
+    /* ── Button ── */
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 0.85rem;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: #fff;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      letter-spacing: 0.02em;
+      transition: opacity 0.2s, transform 0.15s;
+    }
+
+    .btn:hover:not(:disabled) { opacity: 0.9; transform: translateY(-1px); }
+    .btn:active:not(:disabled) { transform: translateY(0); }
+
+    .btn:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    /* ── Loading spinner ── */
+    .spinner {
+      display: inline-block;
+      width: 18px;
+      height: 18px;
+      border: 3px solid rgba(255,255,255,0.4);
+      border-top-color: #fff;
+      border-radius: 50%;
+      animation: spin 0.7s linear infinite;
+      vertical-align: middle;
+      margin-right: 6px;
+    }
+
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    /* ── Error ── */
+    .error-msg {
+      text-align: center;
+      color: #c0392b;
+      font-size: 0.875rem;
+      margin-top: 0.75rem;
+    }
+
+    /* ── Footer ── */
+    footer {
+      margin-top: 1.25rem;
+      font-size: 0.75rem;
+      color: rgba(255,255,255,0.65);
+      text-align: center;
+    }
+
+    footer a { color: rgba(255,255,255,0.85); }
+
+    /* ── Fade-in animation for new activity ── */
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-in { animation: fadeSlideIn 0.35s ease forwards; }
+  </style>
+</head>
+<body>
+
+  <div class="card" role="main" aria-label="Random activity card">
+    <div class="card-header">
+      <span class="emoji" role="img" aria-label="lightbulb">💡</span>
+      <h1>Bored? Let's Fix That.</h1>
+      <p>Powered by the Bored API</p>
+    </div>
+
+    <!-- Activity text -->
+    <div id="activity-box" aria-live="polite" aria-atomic="true">
+      <span id="activity-text">Loading your activity…</span>
+    </div>
+
+    <!-- Meta info -->
+    <div class="meta-grid" id="meta-grid" aria-label="Activity details">
+      <div class="meta-item">
+        <div class="meta-label">Type</div>
+        <div class="meta-value"><span class="type-badge" id="meta-type">—</span></div>
+      </div>
+      <div class="meta-item">
+        <div class="meta-label">Participants</div>
+        <div class="meta-value" id="meta-participants">—</div>
+      </div>
+      <div class="meta-item">
+        <div class="meta-label">Duration</div>
+        <div class="meta-value" id="meta-duration">—</div>
+      </div>
+      <div class="meta-item">
+        <div class="meta-label">Kid Friendly</div>
+        <div class="meta-value" id="meta-kid">—</div>
+      </div>
+    </div>
+
+    <!-- Optional link -->
+    <div id="activity-link-wrap" style="display:none;">
+      <a id="activity-link" href="#" target="_blank" rel="noopener noreferrer">Learn more ↗</a>
+    </div>
+
+    <!-- Action button -->
+    <button class="btn" id="new-activity-btn" onclick="fetchActivity()">
+      🎲 Get a New Activity
+    </button>
+
+    <p class="error-msg" id="error-msg" role="alert" style="display:none;"></p>
+  </div>
+
+  <footer>
+    Data from <a href="https://bored-api.appbrewery.com/" target="_blank" rel="noopener noreferrer">bored-api.appbrewery.com</a>
+  </footer>
+
+  <script>
+    const API_URL = '/api/activity';
+
+    const activityText   = document.getElementById('activity-text');
+    const metaType       = document.getElementById('meta-type');
+    const metaParticip   = document.getElementById('meta-participants');
+    const metaDuration   = document.getElementById('meta-duration');
+    const metaKid        = document.getElementById('meta-kid');
+    const linkWrap       = document.getElementById('activity-link-wrap');
+    const activityLink   = document.getElementById('activity-link');
+    const btn            = document.getElementById('new-activity-btn');
+    const errorMsg       = document.getElementById('error-msg');
+    const activityBox    = document.getElementById('activity-box');
+
+    // Capitalise first letter of a string
+    function capitalise(str) {
+      if (!str) return '—';
+      return str.charAt(0).toUpperCase() + str.slice(1);
+    }
+
+    function setLoading(isLoading) {
+      if (isLoading) {
+        btn.disabled = true;
+        btn.innerHTML = '<span class="spinner" aria-hidden="true"></span> Finding something…';
+      } else {
+        btn.disabled = false;
+        btn.innerHTML = '🎲 Get a New Activity';
+      }
+    }
+
+    function showError(message) {
+      errorMsg.textContent = message;
+      errorMsg.style.display = 'block';
+    }
+
+    function hideError() {
+      errorMsg.style.display = 'none';
+    }
+
+    async function fetchActivity() {
+      setLoading(true);
+      hideError();
+
+      try {
+        const res = await fetch(API_URL);
+        if (!res.ok) throw new Error(`Server responded with ${res.status}`);
+        const data = await res.json();
+        renderActivity(data);
+      } catch (err) {
+        showError('Oops — couldn\'t load an activity. Is the server running?');
+        console.error(err);
+      } finally {
+        setLoading(false);
+      }
+    }
+
+    function renderActivity(data) {
+      // Animate the card content in
+      activityBox.classList.remove('animate-in');
+      void activityBox.offsetWidth; // reflow to restart animation
+      activityBox.classList.add('animate-in');
+
+      activityText.textContent = data.activity || 'No activity found.';
+      metaType.textContent     = capitalise(data.type) || '—';
+      metaParticip.textContent = data.participants === 1
+        ? '1 person'
+        : `${data.participants} people`;
+      metaDuration.textContent = capitalise(data.duration) || '—';
+      metaKid.textContent      = data.kidFriendly ? '✅ Yes' : '❌ No';
+
+      // Show/hide the "learn more" link
+      if (data.link) {
+        activityLink.href    = data.link;
+        linkWrap.style.display = 'block';
+      } else {
+        linkWrap.style.display = 'none';
+      }
+    }
+
+    // Load an activity on page start
+    fetchActivity();
+  </script>
+</body>
+</html>
