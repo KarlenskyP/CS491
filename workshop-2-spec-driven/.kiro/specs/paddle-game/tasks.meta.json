@@ -1,0 +1,458 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Project scaffolding and file structure": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431454908
+      },
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431462030
+      },
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431649053
+      }
+    ],
+    "2.1 Define all constants at the top of `game.js`": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431454955
+      },
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431652616
+      },
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431687621
+      }
+    ],
+    "2.2 Implement `createInitialGameState()` factory function": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431454983
+      },
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431689672
+      },
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431738003
+      }
+    ],
+    "3.1 Implement `InputHandler` with `keys` Map and `onKeyDown` / `onKeyUp` / `clearAll` methods": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455003
+      },
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431740163
+      },
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431832254
+      }
+    ],
+    "3.2 Implement `InputHandler.applyPaddleVelocities(state, dt)`": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455030
+      },
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431836420
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792432919723
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792432922186
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792432975424
+      }
+    ],
+    "4.1 Implement `PhysicsEngine.movePaddles(state, dt)`": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455049
+      },
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431838465
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792432989646
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792432992147
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433052180
+      }
+    ],
+    "4.3 Implement `PhysicsEngine.moveBall(state, dt)`": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455078
+      },
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431742124
+      },
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431834264
+      }
+    ],
+    "4.4 Implement `PhysicsEngine.resolveWallCollisions(state)`": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455097
+      },
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431840299
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433055360
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433057816
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433124993
+      }
+    ],
+    "4.5 Implement `PhysicsEngine.resolvePaddleCollisions(state)`": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455113
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433128182
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433252879
+      }
+    ],
+    "4.8 Implement `PhysicsEngine.detectScoreEvent(state)`": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455131
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433266550
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433336249
+      }
+    ],
+    "5. Checkpoint — Ensure all physics and input tests pass": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455147
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433339404
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433411747
+      }
+    ],
+    "6.1 Implement `AIController` with `targetOffset` and `lastBallDirX` state": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455166
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433416337
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433502443
+      }
+    ],
+    "7.1 Implement `StateMachine.transition(state, event)` covering all valid transitions": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455184
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433504986
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433839456
+      }
+    ],
+    "8.1 Implement `Renderer.resize()` with the aspect-ratio scaling logic": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455208
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433842712
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792434142546
+      }
+    ],
+    "8.3 Implement `Renderer.draw(state)` — static elements": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455227
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792434145002
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792434377275
+      }
+    ],
+    "8.4 Implement `Renderer.drawOverlay(state)` for non-playing phases": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455245
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792434379898
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792434826993
+      }
+    ],
+    "8.5 Implement `Renderer.drawFlash(state)` scoring flash animation": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455262
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792434829727
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792435089321
+      }
+    ],
+    "9. Checkpoint — Ensure all renderer and state machine tests pass": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455279
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792435092820
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792435128228
+      }
+    ],
+    "10.1 Implement the `tick(timestamp)` function and `requestAnimationFrame` loop": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455297
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792435132213
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792435300091
+      }
+    ],
+    "10.2 Wire event listeners": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455314
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792435304546
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792435453366
+      }
+    ],
+    "10.3 Implement canvas 2D context availability check": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455333
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792435456292
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792435555559
+      }
+    ],
+    "11. Final checkpoint — Ensure all tests pass": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431455353
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792435559042
+      },
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792435566691
+      }
+    ],
+    "2. Define constants and GameState factory": [
+      {
+        "executionId": "fdd40177-6e77-4241-97d5-7a17c99b81f8",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792431738029
+      }
+    ],
+    "3. Implement InputHandler": [
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792432975451
+      }
+    ],
+    "4. Implement PhysicsEngine": [
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433336273
+      }
+    ],
+    "6. Implement AIController": [
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433502470
+      }
+    ],
+    "7. Implement StateMachine": [
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792433839484
+      }
+    ],
+    "8. Implement Renderer": [
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792435089350
+      }
+    ],
+    "10. Implement Game Loop and wire all subsystems": [
+      {
+        "executionId": "100be5c4-7e62-4a6f-8505-30ca52c3f48c",
+        "chatSessionId": "sess_3a49686c-d5f6-429a-b716-81fdcc137888",
+        "timestamp": 1792435555588
+      }
+    ]
+  }
+}
